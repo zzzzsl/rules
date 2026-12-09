@@ -1,0 +1,51 @@
+# 抖音 / 字节系 分流规则集 —— Clash.Meta / mihomo 规则提供者（behavior: classical）
+# 一般指向 DIRECT；如需国内直连可不需要本规则集
+payload:
+  # > 抖音核心业务域
+  - DOMAIN-SUFFIX,douyin.com
+  - DOMAIN-SUFFIX,douyinpic.com
+  - DOMAIN-SUFFIX,douyinstatic.com
+  - DOMAIN-SUFFIX,douyinvod.com
+  - DOMAIN-SUFFIX,douyincdn.com
+  - DOMAIN-SUFFIX,douyinec.com
+  - DOMAIN-SUFFIX,douyinlive.com
+  - DOMAIN-SUFFIX,iesdouyin.com
+  - DOMAIN-SUFFIX,amemv.com
+  - DOMAIN-SUFFIX,snssdk.com
+  - DOMAIN-SUFFIX,musical.ly
+  # > 字节跳动基础设施
+  - DOMAIN-SUFFIX,bytedance.com
+  - DOMAIN-SUFFIX,bytedance.net
+  - DOMAIN-SUFFIX,byted.org
+  - DOMAIN-SUFFIX,byteimg.com
+  - DOMAIN-SUFFIX,bytedns.com
+  - DOMAIN-SUFFIX,bytednsdoc.com
+  - DOMAIN-SUFFIX,bytedns.net
+  - DOMAIN-SUFFIX,bytecdn.cn
+  - DOMAIN-SUFFIX,byteicdn.com
+  - DOMAIN-SUFFIX,bytetos.com
+  - DOMAIN-SUFFIX,bytegoofy.com
+  - DOMAIN-SUFFIX,bytescm.com
+  - DOMAIN-SUFFIX,ibytedtos.com
+  - DOMAIN-SUFFIX,pstatp.com
+  - DOMAIN-SUFFIX,zjcdn.com
+  - DOMAIN-SUFFIX,zjurl.cn
+  - DOMAIN-SUFFIX,zjbyteimg.com
+  - DOMAIN-SUFFIX,zijieapi.com
+  - DOMAIN-SUFFIX,volccdn.com
+  - DOMAIN-SUFFIX,volcvideo.com
+  - DOMAIN-SUFFIX,volces.com
+  # > 抖音电商 / 抖店
+  - DOMAIN-SUFFIX,jinritemai.com
+  - DOMAIN-SUFFIX,ecombdapi.com
+  # > 字节全家桶
+  - DOMAIN-SUFFIX,toutiao.com
+  - DOMAIN-SUFFIX,toutiaoimg.com
+  - DOMAIN-SUFFIX,toutiaocdn.com
+  - DOMAIN-SUFFIX,ixigua.com
+  - DOMAIN-SUFFIX,ixiguavideo.com
+  - DOMAIN-SUFFIX,fanqienovel.com
+  - DOMAIN-SUFFIX,dongchedi.com
+  - DOMAIN-SUFFIX,huoshan.com
+  - DOMAIN-SUFFIX,capcut.cn
+  - DOMAIN-SUFFIX,jianying.com
