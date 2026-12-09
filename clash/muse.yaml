@@ -1,0 +1,40 @@
+# Meta Muse 分流规则集 —— Clash.Meta / mihomo 规则提供者（behavior: classical）
+# 用法：
+#   rule-providers:
+#     muse:
+#       type: http
+#       behavior: classical
+#       format: yaml
+#       url: https://github.com/zzzzsl/rules/raw/main/clash/muse.yaml
+#       path: ./ruleset/muse.yaml
+#       interval: 86400
+#   rules:
+#     - RULE-SET,muse,Muse
+payload:
+  # > Muse 本体（网站 / 会话主机 / API / 内容主机）
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,metaaiusercontent.com
+  - DOMAIN-SUFFIX,ecto1usercontent.com
+  - DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+
+  # > Meta 全线（账号登录、头像、CDN、实时连接、graph）
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,facebook.net
+  - DOMAIN-SUFFIX,fb.com
+  - DOMAIN-SUFFIX,fbsbx.com
+  - DOMAIN-SUFFIX,fbcdn.net
+  - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,cdninstagram.com
+  - DOMAIN-SUFFIX,threads.com
+  - DOMAIN-SUFFIX,threads.net
+
+  # > 兜底 A：域名带 muse / metaai / aivm 的一律走代理（防新域名）
+  - DOMAIN-KEYWORD,muse
+  - DOMAIN-KEYWORD,metaai
+  - DOMAIN-KEYWORD,aivm
+
+  # > 兜底 B：App 直接连 IP（Meta 的 ASN 32934）
+  - IP-ASN,32934,no-resolve
