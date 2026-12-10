@@ -1,0 +1,24 @@
+# 美团 / 大众点评 / 猫眼 分流规则集（Loon / Surge / Shadowrocket 通用）
+# 用法：Loon → 配置 → 远程规则 → + → 填本文件地址，策略选 DIRECT
+# 美团按城市 + 定位出价，走代理会串城市、定位漂移、优惠券异常，建议 DIRECT
+
+# 美团：外卖、买菜、优选、酒店、打车、单车、到店都在这几个域下
+DOMAIN-SUFFIX,meituan.com
+DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,sankuai.com
+
+# 大象（美团内部 IM，App 内客服与推送会用到）
+DOMAIN-SUFFIX,neixin.cn
+
+# 大众点评
+DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,dpfile.com
+
+# 猫眼电影
+DOMAIN-SUFFIX,maoyan.com
+
+# 美团云 / 企业版
+DOMAIN-SUFFIX,mtyun.com
+
+# 美团单车（原摩拜）
+DOMAIN-SUFFIX,mobike.com

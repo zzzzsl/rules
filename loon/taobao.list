@@ -1,0 +1,47 @@
+# 淘宝 / 天猫 / 阿里系 分流规则集（Loon / Surge / Shadowrocket 通用）
+# 用法：Loon → 配置 → 远程规则 → + → 填本文件地址，策略选 DIRECT
+# 本文件不含策略名，策略由远程规则那一行的 policy= 决定，要改走节点只改那一处即可
+# 注意：淘宝对代理 IP 很敏感（登录风控、下单失败、个性化价格），建议默认 DIRECT
+
+# 淘宝 / 天猫 主站
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,tmall.com
+DOMAIN-SUFFIX,tmall.hk
+DOMAIN-SUFFIX,tb.cn
+DOMAIN-SUFFIX,taobaocdn.com
+DOMAIN-SUFFIX,tbcdn.cn
+
+# 图片 / 静态资源 / CDN（alicdn 同时被淘宝、天猫、闲鱼、支付宝 H5 复用）
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,alikunlun.com
+DOMAIN-SUFFIX,alikunlun.net
+DOMAIN-SUFFIX,kunlungr.com
+
+# 阿里妈妈：淘宝联盟 / 广告投放 / 数据统计
+DOMAIN-SUFFIX,alimama.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,tanx.com
+
+# 支付宝：淘宝下单、支付跳转
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipayobjects.com
+
+# 菜鸟：物流详情、取件码、裹裹
+DOMAIN-SUFFIX,cainiao.com
+
+# 阿里系其他业务（只买淘宝可不留，整段删掉不影响上面）
+DOMAIN-SUFFIX,alibaba.com
+DOMAIN-SUFFIX,alibaba-inc.com
+DOMAIN-SUFFIX,aliexpress.com
+DOMAIN-SUFFIX,1688.com
+DOMAIN-SUFFIX,goofish.com
+DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,etao.com
+DOMAIN-SUFFIX,ele.me
+DOMAIN-SUFFIX,elemecdn.com
+DOMAIN-SUFFIX,dingtalk.com
+DOMAIN-SUFFIX,aliyun.com
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,youku.com
+DOMAIN-SUFFIX,uc.cn
